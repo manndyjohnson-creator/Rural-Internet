@@ -1,0 +1,8 @@
+{
+  "name": "ruralnetinstallers",
+  "version": "1.0.0",
+  "description": "RuralNet Installers - Professional Rural Connectivity Website in PHP",
+  "scripts": {
+    "dev": "php -S localhost:8000"
+  }
+}
